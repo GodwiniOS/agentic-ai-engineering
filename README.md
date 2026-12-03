@@ -18,8 +18,11 @@ Every day: one concept, one working experiment (Rust and/or Python), one log ent
 ## Run the experiments
 
 ```bash
-cd rust/agent-runtime && cargo test && cargo run
-cd python/llm-api && pip install pydantic pytest && pytest -q && python harness.py
+pip install pydantic pytest mypy
+cd rust/agent-runtime && cargo test && cargo run           # Day 01
+cd rust/ownership && cargo test                            # Day 02
+cd python/llm-api && pytest -q && python harness.py        # Day 01
+cd python/llm-inference && pytest -q && python sampling.py # Day 02
 ```
 
 ## Rules I follow
