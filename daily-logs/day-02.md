@@ -40,4 +40,4 @@
 - Rust: Serde; Python: Pydantic
 
 ## Related HospitalOS PR
-- _add link_
+- [HospitalOS PR #2: health API](https://github.com/ABHA-HospitalOS/hospitalos/pull/2)
